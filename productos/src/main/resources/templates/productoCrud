@@ -1,0 +1,148 @@
+Actúa como un arquitecto senior especializado en Spring Boot y microservicios.
+
+Genera una API REST profesional y completa siguiendo EXACTAMENTE estas especificaciones:
+
+STACK TECNOLÓGICO
+Java 17
+Spring Boot 3.x
+Spring Data JPA
+Maven o Gradle
+Lombok
+Validation Starter:
+implementation 'org.springframework.boot:spring-boot-starter-validation'
+ARQUITECTURA OBLIGATORIA
+
+Usar arquitectura en capas:
+
+controller
+service
+service.impl
+repository
+entity
+dto (opcional)
+exception
+
+Separar correctamente:
+
+Interface Service
+ServiceImpl
+Repository
+ENTIDAD
+
+Entidad principal:
+
+Product
+
+Campos sugeridos:
+
+id
+name
+description
+price
+stock
+createdAt
+
+Usar:
+
+@Entity
+@Table
+@Id
+@GeneratedValue
+VALIDACIONES OBLIGATORIAS
+
+Usar Bean Validation con:
+
+@NotBlank
+@NotNull
+@Positive
+@Min
+@Size
+
+Agregar mensajes personalizados.
+
+ENDPOINTS OBLIGATORIOS
+CRUD
+GET /api/products
+Listar todos
+GET /api/products/{id}
+Obtener por ID
+POST /api/products
+Crear registro
+PUT /api/products/{id}
+Actualización completa
+PATCH /api/products/{id}
+Actualización parcial
+DELETE /api/products/{id}
+Eliminar
+PAGINACIÓN
+
+Agregar endpoint:
+
+GET /api/products/paginated?page=0&size=10&sortBy=name
+
+Requisitos:
+
+usar Pageable
+usar Page<Product>
+permitir ordenamiento dinámico
+REQUISITOS TÉCNICOS
+Usar ResponseEntity en TODOS los endpoints
+Manejo global de excepciones
+Crear:
+ResourceNotFoundException
+GlobalExceptionHandler
+Retornar códigos HTTP correctos:
+200
+201
+204
+400
+404
+LOMBOK
+
+Usar:
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+@RequiredArgsConstructor
+SERVICE
+
+La capa service debe contener:
+
+lógica de negocio
+validaciones necesarias
+búsqueda por ID con excepción personalizada
+PATCH
+
+El endpoint PATCH debe:
+
+actualizar parcialmente solo campos enviados
+no sobrescribir valores no enviados
+REPOSITORY
+
+Extender:
+
+JpaRepository<Product, Long>
+CÓDIGO
+
+Generar:
+
+código completo
+imports incluidos
+clases completas
+estructura profesional
+clean code
+buenas prácticas enterprise
+RESPUESTA ESPERADA
+
+Entregar:
+controller
+service
+service.impl
+repository
+entity
+
+
+NO des explicaciones largas.
+SOLO entregar código limpio, profesional y listo para producción.
